@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лекція 12-13: Практика CSS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1 style="color: red;">Це заголовок H1 (Inline стиль)</h1>
+    <style>
+        h2 {
+            color: green;
+        }
+    </style>
+    <h2>Це заголовок H2 (Internal стиль)</h2>
+    <p>Це абзац з текстом, який має бути синім (External стиль).</p>
+
+    <hr>
+
+    <div id="header">
+        <h1>Мій Сайт</h1>
+        <p>Ласкаво просимо!</p>
+    </div>
+
+    <h2>Стаття 1</h2>
+    <p class="highlight">Це дуже важливий текст.</p>
+    <p>Це звичайний текст.</p>
+    <p class="highlight">І це теж важливий текст.</p>
+
+    <div id="footer">
+        <p>Контакти та інформація</p>
+    </div>
+
+    <hr>
+
+    <p style="background-color: lightblue;">
+        Це параграф (блочний елемент), а всередині нього
+        <span style="background-color: lightcoral;">це спан (рядковий елемент)</span>.
+        Ви бачите, як вони відображаються.
+    </p>
+    <div style="background-color: lightgreen;">
+        Це DIV (блочний елемент).
+    </div>
+    <a href="#" style="background-color: yellow;">Це посилання (рядковий елемент).</a>
+    <a href="#" style="background-color: orange;">І ще одне посилання (теж рядкове).</a>
+
+</body>
+
+</html>
